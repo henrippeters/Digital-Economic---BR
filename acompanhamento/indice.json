@@ -1,0 +1,54 @@
+{
+  "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6385-7-dezembro-1976-357234-normaatualizada-pl.html": {
+    "titulo": "Lei 6.385/1976 · Mercado de valores mobiliários",
+    "sha256": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2022/lei-14478-21-dezembro-2022-793516-publicacaooriginal-166582-pl.html": {
+    "titulo": "Lei 14.478/2022 · Serviços de ativos virtuais",
+    "sha256": "9617ff45185f0312a3ccffdd021649c418d75c508b5caedc1ec9530d57093ee0",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html": {
+    "titulo": "Lei 13.709/2018 · LGPD",
+    "sha256": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2020/lei-14063-23-setembro-2020-790659-normaatualizada-pl.html": {
+    "titulo": "Lei 14.063/2020 · Assinaturas eletrônicas",
+    "sha256": "90d7953868c7240ad64a0cd00e5ac839e576199044c67e551652b7d6f1de180c",
+    "arquivo": "consultar o manifesto do pacote inicial",
+    "data_observacao": "2026-12-03",
+    "situacao": "bytes coincidentes com o pacote inicial"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12865-9-outubro-2013-777235-normaatualizada-pl.html": {
+    "titulo": "Arranjos e instituições de pagamento",
+    "sha256": "b2d1dc95669e158c718858919a7335faf425fa30587c0d246abc69c4b1adb8d2",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/b2d1dc95669e158c718858919a7335faf425fa30587c0d246abc69c4b1adb8d2.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12529-30-novembro-2011-611850-normaatualizada-pl.html": {
+    "titulo": "Sistema Brasileiro de Defesa da Concorrência",
+    "sha256": "66a282b07e57b1ff26a8bd0ba5a4104584906c34be68518f7a86dab1c3fec03c",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/66a282b07e57b1ff26a8bd0ba5a4104584906c34be68518f7a86dab1c3fec03c.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  },
+  "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html": {
+    "titulo": "Propriedade industrial",
+    "sha256": "bb983a4287a5c09e956a2fc11e46c099e240695d80db9b946becd92e7f888515",
+    "sha256_anterior": null,
+    "arquivo": "acompanhamento/originais/bb983a4287a5c09e956a2fc11e46c099e240695d80db9b946becd92e7f888515.html",
+    "data_observacao": "2026-12-03",
+    "situacao": "coleta técnica; redação, vigência e efeitos a conferir"
+  }
+}
