@@ -1,0 +1,235 @@
+{
+  "jurisdicao": "BR",
+  "data": "2026-12-03",
+  "taxonomia_academica": [],
+  "grande_area": "6.00.00.00-7 — Ciências Sociais Aplicadas",
+  "area": "6.01.00.00-1 — Direito",
+  "nota_metodologica": "Os destinos por assunto são escolhas editoriais. A tabela lista 19 especialidades; em Direitos Especiais não há especialidades de quarto nível listadas. Para submissões acadêmicas, verificar as regras do formulário específico.",
+  "fonte_da_tabela": "https://institucional.ufrrj.br/corin/files/2023/05/Tabela-Completa-das-Areas-CAPES.pdf#page=19",
+  "assuntos": [
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Propriedade Industrial (Patentes, Marcas, Desenhos Industriais, Indicações Geográficas)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Direito Autoral (Direitos de Autor e Conexos)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Proteção de Software e Topografia de Circuitos Integrados",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Cultivares",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Segredo Industrial e Concorrência Desleal",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito da Propriedade Intelectual",
+      "assunto": "Transferência de Tecnologia e Franquias (Franchising)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Concorrencial (Antitruste)",
+      "assunto": "Controle de Estruturas (Atos de Concentração)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Concorrencial (Antitruste)",
+      "assunto": "Repressão a Infrações à Ordem Econômica (Cartéis, Abuso de Posição Dominante)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Sistema Financeiro Nacional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Operações Bancárias e de Crédito",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Valores Mobiliários e Regulação da CVM",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Fundos de Investimento",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Empresarial (Comercial)",
+      "grupo": "Direito Bancário e Mercado de Capitais",
+      "assunto": "Fintechs e Meios de Pagamento",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Marco Civil da Internet e Governança da Rede",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Proteção de Dados Pessoais e Privacidade (LGPD, GDPR)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Segurança Cibernética e Resposta a Incidentes",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Inteligência Artificial e Regulação Algorítmica",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Direito das Telecomunicações",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Contratos de Tecnologia (SaaS, Cloud Computing, Licenciamento)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Criptoativos, Blockchain e Web3",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Provas Digitais e Perícia Forense Computacional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Direito do Entretenimento Digital, Games e E-sports",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Direito Digital, Tecnologia e Inovação",
+      "grupo": null,
+      "assunto": "Moderação de Conteúdo e Liberdade de Expressão Digital",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Ordem Econômica Constitucional",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Regulação de Mercados e Infraestrutura",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Direito Econômico",
+      "assunto": "Defesa Comercial (Antidumping, Subsídios, Salvaguardas)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Programas de Integridade e Anticorrupção",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Investigações Corporativas Internas",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Prevenção à Lavagem de Dinheiro (PLD/FT)",
+      "repositorio": "Digital-Econ-mico---BR"
+    },
+    {
+      "capitulo": "Áreas Especializadas, Setoriais e Transversais",
+      "grupo": "Compliance, Riscos e Governança",
+      "assunto": "Governança Ambiental, Social e Corporativa (ESG)",
+      "repositorio": "Digital-Econ-mico---BR"
+    }
+  ],
+  "originais": [
+    {
+      "titulo": "Lei 6.385/1976 · Mercado de valores mobiliários",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6385-7-dezembro-1976-357234-normaatualizada-pl.html",
+      "sha256": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45",
+      "original_no_zip": "e23da186f0b1daa0108ea50e048cb5fc9adb91ed5575ab33373e32011f809c45.html",
+      "coleta": "2026-12-02T19:57:51.850105+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei 14.478/2022 · Serviços de ativos virtuais",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2022/lei-14478-21-dezembro-2022-793516-publicacaooriginal-166582-pl.html",
+      "sha256": "9617ff45185f0312a3ccffdd021649c418d75c508b5caedc1ec9530d57093ee0",
+      "original_no_zip": "9617ff45185f0312a3ccffdd021649c418d75c508b5caedc1ec9530d57093ee0.html",
+      "coleta": "2026-12-02T19:57:51.161053+00:00",
+      "versao": "publicação original",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei 13.709/2018 · LGPD",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "sha256": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596",
+      "original_no_zip": "5ade20f12d206504f3beb13a0595d144efc891229ad0e6badcebfa97a8a83596.html",
+      "coleta": "2026-12-02T19:57:51.848883+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    },
+    {
+      "titulo": "Lei 14.063/2020 · Assinaturas eletrônicas",
+      "fonte": "https://www2.camara.leg.br/legin/fed/lei/2020/lei-14063-23-setembro-2020-790659-normaatualizada-pl.html",
+      "sha256": "90d7953868c7240ad64a0cd00e5ac839e576199044c67e551652b7d6f1de180c",
+      "original_no_zip": "90d7953868c7240ad64a0cd00e5ac839e576199044c67e551652b7d6f1de180c.html",
+      "coleta": "2026-12-02T19:57:51.851325+00:00",
+      "versao": "texto apresentado como atualizado pela Câmara",
+      "vigencia_por_dispositivo": "a conferir"
+    }
+  ],
+  "orgaos": [
+    "https://github.com/henrippeters/CVM-BR",
+    "https://github.com/henrippeters/BC-BR",
+    "https://github.com/henrippeters/RFB"
+  ],
+  "criterio_de_lacuna": "Cada assunto aguarda inventário e reconciliação do inteiro teor por órgão, território, série e período. Um diploma de partida pode atender a múltiplos assuntos."
+}
