@@ -1,6 +1,35 @@
 {
-  "data": "2026-12-06",
+  "data": "2026-12-07",
   "fontes_previstas": 7,
-  "conferidas": 7,
-  "pendencias": []
+  "conferidas": 0,
+  "pendencias": [
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6385-7-dezembro-1976-357234-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2022/lei-14478-21-dezembro-2022-793516-publicacaooriginal-166582-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2020/lei-14063-23-setembro-2020-790659-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12865-9-outubro-2013-777235-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12529-30-novembro-2011-611850-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1996/lei-9279-14-maio-1996-374644-normaatualizada-pl.html",
+      "erro": "<urlopen error timed out>"
+    }
+  ]
 }
